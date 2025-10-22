@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u7A0B\u5F0F\u4F5C\u696D\\homework\\2.23\\2.23\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66B90743-6F93-46E5-89BE-51D4B34248AD}|2.23\\2.23.vcxproj|C:\\\u7A0B\u5F0F\u4F5C\u696D\\homework\\2.23\\2.23\\2.23\\2.23.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{66B90743-6F93-46E5-89BE-51D4B34248AD}|2.23\\2.23.vcxproj|solutionrelative:2.23\\2.23.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "2.23.cpp",
+              "DocumentMoniker": "C:\\\u7A0B\u5F0F\u4F5C\u696D\\homework\\2.23\\2.23\\2.23\\2.23.cpp",
+              "RelativeDocumentMoniker": "2.23\\2.23.cpp",
+              "ToolTip": "C:\\\u7A0B\u5F0F\u4F5C\u696D\\homework\\2.23\\2.23\\2.23\\2.23.cpp*",
+              "RelativeToolTip": "2.23\\2.23.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-22T16:13:41.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
